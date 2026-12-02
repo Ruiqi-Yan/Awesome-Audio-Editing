@@ -28,6 +28,7 @@ A curated list of models, benchmarks, tools and guides for audio editing
 ### General-Purpose Audio Editing
 | &nbsp;&nbsp;&nbsp;&nbsp;Date&nbsp;&nbsp;&nbsp;&nbsp; | Title | Relevant&nbsp;Resources |
 |:--------:|:------|:------:|
+| 2026-11 | **Complex & Selective Audio Editing Benchmarks (SteerSound)** | [arXiv](https://arxiv.org/abs/2611.10630)/[GitHub](https://github.com/GeWu-Lab/SteerSound)/[HuggingFace](https://huggingface.co/datasets/GeWu-Lab/SteerSound)/[Demo](https://gewu-lab.github.io/SteerSound/) |
 | 2026-06 | **MMAE: A Massive Multitask Audio Editing Benchmark** | [arXiv](https://arxiv.org/abs/2606.07229)/[Github](https://github.com/ddlBoJack/MMAE)/[HuggingFace](https://huggingface.co/datasets/BoJack/MMAE) |
 
 ### Speech Editing
@@ -91,6 +92,7 @@ A curated list of models, benchmarks, tools and guides for audio editing
 ### Audio Editing
 | &nbsp;&nbsp;&nbsp;&nbsp;Date&nbsp;&nbsp;&nbsp;&nbsp; | Title | Relevant&nbsp;Resources |
 |:--------:|:------|:------:|
+| 2026-11 | **SteerSound: Steer Unified Audio Editing Toward Reliable Source Selection** | [arXiv](https://arxiv.org/abs/2611.10630)/[GitHub](https://github.com/GeWu-Lab/SteerSound)/[HuggingFace](https://huggingface.co/GeWu-Lab/SteerSound)/[Demo](https://gewu-lab.github.io/SteerSound/) |
 | 2026-09 | **One-Stage Multi-Task Instruction-Guided 3D Spatial Audio Editing** | [arXiv](https://arxiv.org/abs/2609.04975)/[Github](https://github.com/MM-Speech/SwanWeave)/[Demo](https://swanaigc.github.io/#swanweave) |
 | 2026-06 | **Bagpiper-Edit: Zero-Shot Open-Ended Audio Editing via Rich-Caption** | [arXiv](https://arxiv.org/abs/2606.21227)/[Github](https://github.com/HsunGong/espnet)/[Demo](https://bagpiper-edit.github.io/) |
 | 2026-06 | **DirectAudioEdit: Inversion-Free Text-Guided Audio Editing via Diffusion Prediction Contrast** | [arXiv](https://arxiv.org/abs/2606.07356)/[Demo](https://directaudioedit.github.io/) |
