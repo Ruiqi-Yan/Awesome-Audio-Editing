@@ -19,6 +19,7 @@ A curated list of models, benchmarks, tools and guides for audio editing
 ## Challenges
 | &nbsp;&nbsp;&nbsp;&nbsp;Date&nbsp;&nbsp;&nbsp;&nbsp; | Title | Relevant&nbsp;Resources |
 |:--------:|:------|:------:|
+| 2026-12 | **AudioSmith — Local-first macOS TTS, voice cloning, audiobooks & dubbing studio (AGPL-3.0)** | [Website](https://actnow.dev/audiosmith) / [GitHub](https://github.com/hehehai/AudioSmith) |
 | 2027 | **Audio-Editing-Challenge (ICASSP 2027)** | [GitHub](https://github.com/Audio-Editing-Challenge/Audio-Editing-Challenge#about-the-challenge)/[Challenge Website](https://audio-editing-challenge.github.io/) |
 
 
