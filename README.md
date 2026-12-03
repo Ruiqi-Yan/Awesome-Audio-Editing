@@ -149,5 +149,6 @@ A curated list of models, benchmarks, tools and guides for audio editing
 | 2026-09 | **Remove Audio: Remove Music from Video (web app)** | [Website](https://remove-audio.com/tools/remove-music-from-video) |
 | 2026-08 | **Remove Background Noise (web app)** | [Website](https://removebackgroundnoise.app/) |
 | 2025-12 | **SAM Audio: Segment Anything in Audio** | [arXiv](https://arxiv.org/abs/2512.18099)/[Github](https://github.com/facebookresearch/sam-audio) |
+| 2026-12 | **ASR Transcriber (offline desktop transcription for Windows)** | [GitHub](https://github.com/Yang-YTY123/asr-transcriber) |
 
 
