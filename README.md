@@ -208,6 +208,7 @@ A curated list of models, benchmarks, tools and guides for audio editing
 ## Tools
 | &nbsp;&nbsp;&nbsp;&nbsp;Date&nbsp;&nbsp;&nbsp;&nbsp; | Title | Relevant&nbsp;Resources |
 |:--------:|:------|:------:|
+| 2026-12 | **Qiayan Audio Converter (browser-local converter between MP3, WAV, M4A, OGG and FLAC)** | [Website](https://tools.qiayanai.com/tools/audio-converter/) |
 | 2026-11 | **SoundTool (67 free browser audio tools: vocal isolation, audio-to-text, beat maker, 30+ virtual instruments)** | [Website](https://soundtool.tools/) |
 | 2026-10 | **QuietTake Noise Remover (browser-local web app)** | [Website](https://noiseremover.site/) |
 | 2026-10 | **Practical Web Tools Studio — Audio Workstation (browser-local)** | [Website](https://practicalwebtools.com/studio/audio-workstation) |
