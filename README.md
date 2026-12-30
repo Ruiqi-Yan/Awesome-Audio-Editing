@@ -55,6 +55,7 @@ A curated list of models, benchmarks, tools and guides for audio editing
 ### Music Editing
 | &nbsp;&nbsp;&nbsp;&nbsp;Date&nbsp;&nbsp;&nbsp;&nbsp; | Title | Relevant&nbsp;Resources |
 |:--------:|:------|:------:|
+| 2026-12 | **SunoPull Cryptographic Provenance & Spectral Artifact Benchmark for Hybrid Human-AI Music** | [Zenodo](https://doi.org/10.5281/zenodo.25472052)/[GitHub](https://github.com/cherryyan1987/sunopull-provenance-benchmark)/[HuggingFace](https://huggingface.co/datasets/cherryyan/sunopull-provenance-benchmark) |
 | 2026-10 | **SMEBENCH: Benchmarking Neural Music Editing with Synthetized MIDI Edits** | [arXiv](https://arxiv.org/abs/2610.36715) |
 | 2026-10 | **AnyEditBench** | [arXiv](https://arxiv.org/abs/2610.15665)/[HuggingFace](https://huggingface.co/datasets/Ririiiii/anyeditbench)/[Demo](https://any-edit.github.io/) |
 | 2026-03 | **LyricEditBench: The First Benchmark for Melody-Preserving Lyric Modification Evaluation** | [arXiv](https://arxiv.org/abs/2603.24589)/[Github](https://github.com/ASLP-lab/YingMusic-Singer-Plus)/[HuggingFace](https://huggingface.co/datasets/ASLP-lab/LyricEditBench) |
