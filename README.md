@@ -55,6 +55,7 @@ A curated list of models, benchmarks, tools and guides for audio editing
 ### Music Editing
 | &nbsp;&nbsp;&nbsp;&nbsp;Date&nbsp;&nbsp;&nbsp;&nbsp; | Title | Relevant&nbsp;Resources |
 |:--------:|:------|:------:|
+| 2026-12 | **Jamlo-MIR & Time-Stretch Benchmarks: Reproducible 6-Engine Time-Stretch, CC BY 4.0 4-Stem Conservation & 156-Clip Detuned/Masked Chord Audit** | [Zenodo](https://doi.org/10.5281/zenodo.25472671)/[GitHub](https://github.com/JackieJLZW/jamlo-research)/[Demo](https://jamlo.app/research/) |
 | 2026-10 | **SMEBENCH: Benchmarking Neural Music Editing with Synthetized MIDI Edits** | [arXiv](https://arxiv.org/abs/2610.36715) |
 | 2026-10 | **AnyEditBench** | [arXiv](https://arxiv.org/abs/2610.15665)/[HuggingFace](https://huggingface.co/datasets/Ririiiii/anyeditbench)/[Demo](https://any-edit.github.io/) |
 | 2026-03 | **LyricEditBench: The First Benchmark for Melody-Preserving Lyric Modification Evaluation** | [arXiv](https://arxiv.org/abs/2603.24589)/[Github](https://github.com/ASLP-lab/YingMusic-Singer-Plus)/[HuggingFace](https://huggingface.co/datasets/ASLP-lab/LyricEditBench) |
@@ -208,6 +209,7 @@ A curated list of models, benchmarks, tools and guides for audio editing
 ## Tools
 | &nbsp;&nbsp;&nbsp;&nbsp;Date&nbsp;&nbsp;&nbsp;&nbsp; | Title | Relevant&nbsp;Resources |
 |:--------:|:------|:------:|
+| 2026-12 | **Jamlo Studio (browser-local 4/6-stem separation, 0.25x-2.00x pitch-locked practice deck, synced video mirror & Guitar/Bass AI TAB workstation)** | [Website](https://jamlo.app/studio/) |
 | 2026-11 | **SoundTool (67 free browser audio tools: vocal isolation, audio-to-text, beat maker, 30+ virtual instruments)** | [Website](https://soundtool.tools/) |
 | 2026-10 | **QuietTake Noise Remover (browser-local web app)** | [Website](https://noiseremover.site/) |
 | 2026-10 | **Practical Web Tools Studio — Audio Workstation (browser-local)** | [Website](https://practicalwebtools.com/studio/audio-workstation) |
