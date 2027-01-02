@@ -212,6 +212,7 @@ A curated list of models, benchmarks, tools and guides for audio editing
 | 2026-10 | **QuietTake Noise Remover (browser-local web app)** | [Website](https://noiseremover.site/) |
 | 2026-10 | **Practical Web Tools Studio — Audio Workstation (browser-local)** | [Website](https://practicalwebtools.com/studio/audio-workstation) |
 | 2026-10 | **Vocal Separator (online vocal and four-stem separation)** | [Website](https://vocalseparator.com/) |
+| 2027-01 | **Instrumental Maker (browser stem splitter: vocals and instrumental, or vocals, drums, bass and other)** | [Website](https://instrumentalmaker.online/) |
 | 2026-10 | **dots.tts.edit Data Pipeline (speech-editing dataset generation)** | [GitHub](https://github.com/studio-dots-ai/dots.tts.edit-data-pipeline) |
 | 2026-09 | **Remove Audio: Remove Music from Video (web app)** | [Website](https://remove-audio.com/tools/remove-music-from-video) |
 | 2026-08 | **Remove Background Noise (web app)** | [Website](https://removebackgroundnoise.app/) |
